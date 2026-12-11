@@ -105,7 +105,7 @@ judged that cost speculative against a certain ops burden today.
 A second concurrent writer, or a sync requirement within 12 months.
 ```
 
-A full sample session is in [examples/example-decision.md](examples/example-decision.md).
+Full sample sessions for every mode and preset are in [examples/](examples/README.md).
 
 ## Design principles
 
