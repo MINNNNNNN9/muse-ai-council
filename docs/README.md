@@ -12,3 +12,5 @@
 - [Privacy and safety](privacy-and-safety.md) — what data goes where
 - [FAQ](faq.md)
 - [Glossary](glossary.md)
+- [One-page brief](one-page-brief.md) · [Multilingual councils](multilingual.md)
+- [領域預設（繁中）](presets.zh-TW.md)
