@@ -1,0 +1,24 @@
+# Examples
+
+All sessions are fictional. Each shows the report format, the disagreement
+score, and the minority report doing their jobs.
+
+## By mode
+
+- [Standard](example-decision.md) — replace support with AI, constraints audited
+- [Quick](quick-mode.md) — Postgres or SQLite, unanimous early exit
+- [Pre-mortem](premortem.md) — paid tier launch, failure stories first
+- [Redteam](redteam.md) — attacking an in-house billing rewrite
+- [Tiebreak](tiebreak.md) — two job offers, forced pick
+
+## By preset
+
+- [Security](security-review.md) — magic-link login
+- [Pricing](pricing.md) — pro tier +20%
+- [Hiring](hiring.md) — senior generalist vs two juniors
+- [Architecture](architecture.md) — monolith vs microservices
+- [Research](research.md) — betting a quarter on a paper's claim
+
+## Other languages
+
+- [繁體中文](zh-tw-session.md) — 客服全面改成 AI？
