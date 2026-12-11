@@ -5,17 +5,18 @@ trustworthy first, more convenient second.
 
 ## Near
 
-- [ ] More eval scenarios, contributed from real (anonymized) failures
+- [x] More eval scenarios (9 traps and counting; contributions welcome)
 - [ ] Decision journal review flow: outcome vs. report, voice track record
-- [ ] Templates for more domains (research, creative, family decisions)
+- [x] Templates for more domains (product, hiring, pricing, contracts,
+      personal, pre-mortem)
+- [ ] Creative and family decision templates
 
 ## Later
 
-- [ ] Council presets: domain-tuned voice stances (e.g. security review,
-      pricing, hiring) without bloating the core skill
-- [ ] Report export formats (one-page brief, slide outline)
-- [ ] Multi-language briefs: deliberate in one language, report in another,
-      with translation checked in the audit phase
+- [x] Council presets: security, pricing, hiring, architecture, research
+- [x] One-page brief export
+- [ ] Slide outline export
+- [x] Multi-language briefs documented; translation checked in audit phase
 
 ## Explicitly not planned
 
