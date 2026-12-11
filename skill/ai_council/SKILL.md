@@ -25,6 +25,15 @@ Extract from the request, asking only for what is missing and material:
   so record them verbatim.
 - **Mode**: `quick` (1 critique round), `standard` (default), or `deep`
   (2–3 rounds plus a final item-by-item check).
+- **Special modes** (same protocol, different brief):
+  - `premortem` — assume the plan already failed a year from now; each voice
+    writes the failure story independently, then the council works backward
+    to the preventable causes.
+  - `redteam` — the decision is already made; all three voices attack it.
+    The Advocate seat becomes the Defender and must answer every attack.
+  - `tiebreak` — exactly two options, deadlocked. Voices argue both sides in
+    Phase 1 (one proposal per option, assigned), then critique, then the
+    synthesis must pick one and name the deciding factor.
 
 State the mode and expected number of voices before starting. A council takes
 longer than a single answer; say so once, briefly.
@@ -128,6 +137,34 @@ mark it addressed, partially addressed, or unaddressed in the recommendation.
 - If disagreement is `high` after the final round, present the split as the
   result. A clear map of why smart voices disagree is a valid outcome; do
   not manufacture a winner.
+
+## Confidence rubric
+
+Confidence in the report is earned, not felt:
+
+- **High** — voices converged, load-bearing claims are evidenced, constraints
+  audited clean.
+- **Medium** — same direction, but a key claim is unverified or a condition
+  must hold.
+- **Low** — genuine split, or the decision hinges on a forecast nobody can
+  evidence. Say what evidence would raise it.
+
+Never report high confidence with high disagreement. That combination means
+the synthesis is hiding something.
+
+## Decision journal
+
+After delivering the report, offer to save it as a dated decision record
+(decision, recommendation, conditions, disagreement, review date). If the
+user accepts:
+
+- Save the full report plus the intake brief, unchanged.
+- Set a review date based on the conditions (default: 90 days, or when a
+  named trigger event occurs).
+- At review, compare outcome against the report: which voice was right,
+  which condition broke, whether the minority report aged better. Record the
+  verdict in the journal. A council that never checks its own record is just
+  theatre.
 
 ## Guardrails
 

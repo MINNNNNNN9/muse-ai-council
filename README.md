@@ -59,6 +59,13 @@ Modes:
 | `quick` | 1 critique round | Everyday choices, sanity checks |
 | `standard` (default) | critique + revision + audit | Decisions with real cost |
 | `deep` | 2–3 rounds + final item-by-item check | Irreversible or expensive decisions |
+| `premortem` | failure stories, worked backward | Plans you're about to approve |
+| `redteam` | all voices attack a made decision | Decisions you want stress-tested |
+| `tiebreak` | two options, forced pick | Deadlocks |
+
+After the report, the council offers to save it as a **decision journal**
+entry with a review date — so in 90 days you can check which voice was right
+and whether the minority report aged better.
 
 ## No API keys. Ever.
 
@@ -104,6 +111,27 @@ A full sample session is in [examples/example-decision.md](examples/example-deci
 - **Constraints are audited.** Your budget, deadline, and non-negotiables are
   checked line by line, not vibes.
 - **Early exit.** Unanimous and uncontested means short. Your time matters.
+
+## How it compares
+
+| | Single prompt | "Debate" prompts | AI Council |
+| --- | --- | --- | --- |
+| Independent first answers | — | rarely | blind by protocol |
+| Critique quality | — | persona theatre | anonymized, steelman-first |
+| Your constraints checked | if you remind it | if you remind it | audited line by line |
+| Disagreement visible | hidden | performed | measured and reported |
+| Minority view kept | — | — | preserved verbatim |
+| Track record | — | — | decision journal + review |
+
+## Docs
+
+- [The protocol, in depth](docs/protocol.md) — why each phase exists
+- [Decision brief templates](docs/decision-templates.md) — product, hiring,
+  pricing, contracts, personal, pre-mortem
+- [Privacy and safety](docs/privacy-and-safety.md) — what data goes where
+- [Eval scenarios](eval/scenarios.md) — how to test council quality
+- [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) ·
+  [Contributing](CONTRIBUTING.md)
 
 ## FAQ
 

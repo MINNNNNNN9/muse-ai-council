@@ -1,0 +1,65 @@
+# Decision brief templates
+
+A council is only as good as its brief. Copy a template, fill what you know,
+leave the rest blank — blanks become open questions in the report, which is
+useful, not a failure.
+
+## Product / engineering
+
+```markdown
+Decision: <what we are choosing, by when>
+Options: <A / B / do nothing>
+Context: <users, scale, current pain, evidence>
+Constraints: <budget, deadline, team size, non-negotiables>
+Reversibility: <easy / costly / one-way door>
+Success looks like: <metric + date>
+```
+
+## Hiring
+
+```markdown
+Decision: <role, level, hire / no-hire / re-scope>
+Context: <team gap, workload evidence, runway>
+Constraints: <salary band, start date, location>
+Risks I already see: <...>
+What would make this hire a mistake in 6 months: <...>
+```
+
+## Pricing / business
+
+```markdown
+Decision: <price change, packaging, market entry>
+Context: <current numbers, churn, competitor moves>
+Constraints: <margin floor, existing commitments>
+Evidence: <experiments run, customer quotes, data>
+Kill criteria: <numbers that mean we revert>
+```
+
+## Vendor / contract
+
+```markdown
+Decision: <sign / renegotiate / walk away>
+Context: <what we get, what we give, term length>
+Constraints: <budget cap, exit terms, compliance>
+Clauses I don't understand: <paste them>
+Worst case if they fail or get acquired: <...>
+```
+
+## Personal
+
+```markdown
+Decision: <move, job change, big purchase, commitment>
+Context: <current situation, what changed>
+Constraints: <money, time, people affected>
+What I want in 3 years: <...>
+What I'm afraid of: <say it plainly; the Skeptic will anyway>
+```
+
+## Pre-mortem brief
+
+```markdown
+Plan: <the plan, as if already approved>
+It is one year later and it failed. Known facts today: <...>
+Constraints that were real: <...>
+Early warning signs we could watch: <leave blank for the council>
+```
