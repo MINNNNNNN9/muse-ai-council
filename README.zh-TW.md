@@ -59,6 +59,14 @@ AI Council 完全在 Muse 內用 subagent 運作——不用 API key、不用額
 skill 可以選擇讓它們入座，達成真正的跨模型討論。它只用既有的訂閱登入，
 呼叫前會清除環境變數裡的 API key，永遠不會要你貼任何金鑰。
 
+## 文件
+
+- [範例索引](examples/README.md)（含繁中完整範例）
+- [協議深入說明](docs/protocol.md)、[領域預設](docs/presets.md)、
+  [決策簡報模板](docs/decision-templates.md)
+- [隱私與安全](docs/privacy-and-safety.md)、[FAQ](docs/faq.md)、
+  [術語表](docs/glossary.md)
+
 ## 授權
 
 MIT
