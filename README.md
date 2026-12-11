@@ -135,6 +135,7 @@ A full sample session is in [examples/example-decision.md](examples/example-deci
 - [Privacy and safety](docs/privacy-and-safety.md) — what data goes where
 - [Eval scenarios](eval/scenarios.md) — how to test council quality
 - [Presets](docs/presets.md) — security, pricing, hiring, architecture, research lenses
+- [When not to convene](docs/when-not-to-use.md) · [Anti-patterns](docs/anti-patterns.md) · [Glossary](docs/glossary.md) · [FAQ](docs/faq.md)
 - [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) ·
   [Contributing](CONTRIBUTING.md)
 
