@@ -1,0 +1,14 @@
+# Docs
+
+- [The protocol, in depth](protocol.md) — why each phase exists, what
+  breaks if you skip it
+- [Presets](presets.md) — security, pricing, hiring, architecture,
+  research lenses
+- [Decision brief templates](decision-templates.md) — product, hiring,
+  pricing, contracts, personal, pre-mortem
+- [Decision journal](decision-journal.md) — record, review, calibrate
+- [When not to convene](when-not-to-use.md) — deliberation where it matters
+- [Anti-patterns](anti-patterns.md) — consensus theatre and friends
+- [Privacy and safety](privacy-and-safety.md) — what data goes where
+- [FAQ](faq.md)
+- [Glossary](glossary.md)
