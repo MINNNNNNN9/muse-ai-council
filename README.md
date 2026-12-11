@@ -1,0 +1,125 @@
+# AI Council — a Muse skill
+
+**Don't trust one AI. Make three argue first.**
+
+AI Council is a skill for [Muse](https://muse.ai) that turns a hard
+decision into a structured three-way deliberation. Three independent voices
+propose, critique each other, revise, and audit — then you get one report that
+shows the conclusion, the disagreement, and the minority view that survived.
+
+One model gives you an answer. A council gives you the argument behind it.
+
+[繁體中文說明](README.zh-TW.md)
+
+## Why
+
+A single AI answer hides its own uncertainty. It sounds confident whether it
+is right or guessing, and you never see the strongest counter-argument.
+
+AI Council fixes that with process, not prompts:
+
+1. **Independent proposals** — three voices answer blind, without seeing each
+   other, so they can't anchor on the first idea.
+2. **Cross-critique** — each voice attacks the other two proposals:
+   wrong assumptions, missing evidence, hidden costs.
+3. **Revision** — each voice revises its own position after the critique.
+4. **Audit** — the revised positions are checked against your constraints.
+5. **Synthesis** — one final report: recommendation, conditions, risks,
+   disagreement level, and the minority report, preserved verbatim.
+
+If all three agree quickly, the council stops early and tells you so.
+If they don't, you see exactly where and why they split.
+
+## Install
+
+Ask your Muse:
+
+> Install the ai_council skill from https://github.com/MINNNNNNN9/muse-ai-council
+
+Or manually copy `skill/ai_council/` into your Muse custom skills folder:
+
+```sh
+git clone https://github.com/MINNNNNNN9/muse-ai-council
+cp -r muse-ai-council/skill/ai_council ~/workspace/custom-skills/
+```
+
+## Use
+
+Just ask for a council on any decision that matters:
+
+- "Convene the council: should we migrate our backend to Go this quarter?"
+- "讓三個 AI 吵一下：要不要把客服全面改成 AI？"
+- "Council mode, quick: Postgres or SQLite for a single-user desktop app?"
+- "Deep council on this contract — find what we'd regret signing."
+
+Modes:
+
+| Mode | Rounds | Best for |
+| --- | --- | --- |
+| `quick` | 1 critique round | Everyday choices, sanity checks |
+| `standard` (default) | critique + revision + audit | Decisions with real cost |
+| `deep` | 2–3 rounds + final item-by-item check | Irreversible or expensive decisions |
+
+## No API keys. Ever.
+
+AI Council runs entirely inside Muse using its own subagents — no API keys,
+no extra accounts, no per-token billing surprises.
+
+If you already have local AI CLIs installed and signed in with your own
+subscriptions (for example Codex, Claude Code, or Antigravity), the skill can
+optionally seat them at the table for true cross-model deliberation. It uses
+only their existing subscription logins, strips API-key environment variables
+before calling them, and never asks you to paste a key anywhere.
+
+## What the report looks like
+
+```markdown
+# Council Report: Postgres or SQLite for a single-user desktop app?
+
+## Recommendation
+SQLite, with a written migration trigger. (Confidence: high, disagreement: low)
+
+## Why
+- All three voices agreed the workload is single-writer and local-first.
+- The Skeptic's backup concern is answered by WAL mode + file copy.
+
+## Conditions
+- Revisit if multi-device sync enters the roadmap.
+
+## Minority report
+The Analyst argued Postgres now avoids a painful migration later; the council
+judged that cost speculative against a certain ops burden today.
+
+## What would change this conclusion
+A second concurrent writer, or a sync requirement within 12 months.
+```
+
+A full sample session is in [examples/example-decision.md](examples/example-decision.md).
+
+## Design principles
+
+- **Blind first round.** Independence before influence.
+- **Disagreement is data.** The report measures it instead of smoothing it over.
+- **Minority views survive.** The losing argument is quoted, not deleted.
+- **Constraints are audited.** Your budget, deadline, and non-negotiables are
+  checked line by line, not vibes.
+- **Early exit.** Unanimous and uncontested means short. Your time matters.
+
+## FAQ
+
+**Is this just three prompts in a trench coat?**
+The prompts are the easy part. The skill is the protocol: blind proposals,
+anonymized critique, revision, constraint audit, disagreement scoring, and a
+report format that refuses to fake consensus.
+
+**Does it work for non-technical decisions?**
+Yes — hiring, pricing, moving cities, signing a lease. If it has trade-offs
+and a cost of being wrong, it belongs in the council.
+
+**What does it cost?**
+Whatever your Muse plan already covers. Optional local CLIs use your existing
+subscriptions. No API keys are read, stored, or sent anywhere.
+
+## License
+
+MIT

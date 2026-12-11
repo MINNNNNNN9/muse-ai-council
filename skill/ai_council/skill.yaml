@@ -1,0 +1,5 @@
+name: "ai_council"
+title: "AI Council"
+description: "Convene three independent AI voices to propose, critique, revise, and audit a hard decision, then deliver one report with the disagreement and minority view preserved. Use for expensive, contested, or hard-to-reverse decisions."
+category: "Work and knowledge"
+include_in_prompt: true
