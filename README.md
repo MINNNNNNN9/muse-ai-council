@@ -154,6 +154,12 @@ and a cost of being wrong, it belongs in the council.
 Whatever your Muse plan already covers. Optional local CLIs use your existing
 subscriptions. No API keys are read, stored, or sent anywhere.
 
+## Star it if it saved you from a confident wrong answer
+
+If the council ever talks you out of a decision you would have regretted —
+or talks you into one with your eyes open — a star helps the next person
+find it. Issues with anonymized bad reports help even more.
+
 ## License
 
 MIT
