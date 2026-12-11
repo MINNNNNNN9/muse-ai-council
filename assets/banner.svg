@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="AI Council: three voices argue, one report">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <style>
+    .t{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6edf3}
+    .big{font-size:64px;font-weight:700}
+    .sub{font-size:28px;fill:#8b949e}
+    .lbl{font-size:20px;font-weight:600}
+    .pulse{animation:p 2.4s ease-in-out infinite}
+    .d1{animation-delay:0s}.d2{animation-delay:.4s}.d3{animation-delay:.8s}
+    @keyframes p{0%,100%{opacity:.45}50%{opacity:1}}
+    .flow{stroke-dasharray:6 8;animation:f 1.6s linear infinite}
+    @keyframes f{to{stroke-dashoffset:-28}}
+  </style>
+  <text x="70" y="130" class="t big">AI Council</text>
+  <text x="70" y="185" class="t sub">Don&#8217;t trust one AI. Make three argue first.</text>
+  <text x="70" y="250" class="t sub" font-size="22">Blind proposals &#8594; critique &#8594; revision &#8594; audit &#8594; one honest report</text>
+  <g stroke="#30363d" stroke-width="2" fill="none">
+    <path class="flow" d="M820 90 L980 180"/><path class="flow" d="M820 180 L980 180"/><path class="flow" d="M820 270 L980 180"/>
+  </g>
+  <g class="t lbl" text-anchor="middle">
+    <circle cx="770" cy="90" r="42" fill="#1f6feb" class="pulse d1"/><text x="770" y="97" fill="#fff">A</text>
+    <circle cx="770" cy="180" r="42" fill="#d29922" class="pulse d2"/><text x="770" y="187" fill="#fff">S</text>
+    <circle cx="770" cy="270" r="42" fill="#238636" class="pulse d3"/><text x="770" y="277" fill="#fff">N</text>
+    <rect x="980" y="128" width="150" height="104" rx="14" fill="#21262d" stroke="#30363d"/>
+    <text x="1055" y="172">Report</text>
+    <text x="1055" y="202" font-size="16" fill="#8b949e">+ minority view</text>
+  </g>
+  <g class="t" font-size="17" fill="#8b949e">
+    <text x="700" y="40">Advocate</text><text x="705" y="140">Skeptic</text><text x="705" y="330">Analyst</text>
+  </g>
+</svg>

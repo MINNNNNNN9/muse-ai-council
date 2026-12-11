@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## 0.2.0
+
+- Animated banner, badges, one-command `install.sh`.
+- Domain presets: security, pricing, hiring, architecture, research.
+- Examples: redteam and tiebreak sessions.
 
 - Special modes: `premortem`, `redteam`, `tiebreak`.
 - Confidence rubric and decision journal with review dates.

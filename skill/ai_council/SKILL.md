@@ -138,6 +138,26 @@ mark it addressed, partially addressed, or unaddressed in the recommendation.
   result. A clear map of why smart voices disagree is a valid outcome; do
   not manufacture a winner.
 
+## Presets
+
+Domain presets retune the three stances without changing the protocol.
+Use one when the decision clearly belongs to a domain; otherwise keep the
+default Advocate / Skeptic / Analyst.
+
+- **Security review** — Attacker (how it breaks), Defender (how it holds),
+  Auditor (what compliance and evidence require).
+- **Pricing** — Growth (what the price unlocks), Margin (unit economics),
+  Customer (what the buyer hears and does).
+- **Hiring** — Team need (the gap this hire fills), Risk (how this hire
+  fails), Market (what else the same budget buys).
+- **Architecture** — Velocity (ship speed), Reliability (failure modes at
+  scale), Cost (build + run + migrate-away).
+- **Research** — Hypothesis (strongest claim), Methods (design flaws),
+  Replication (what would make the result believable elsewhere).
+
+State the preset in the report header so the reader knows which lenses were
+used.
+
 ## Confidence rubric
 
 Confidence in the report is earned, not felt:

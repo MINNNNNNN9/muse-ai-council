@@ -33,7 +33,7 @@ AI Council 用流程解決，不靠提示詞技巧：
 
 ```sh
 git clone https://github.com/MINNNNNNN9/muse-ai-council
-cp -r muse-ai-council/skill/ai_council ~/workspace/custom-skills/
+cd muse-ai-council && sh install.sh
 ```
 
 ## 使用
@@ -45,7 +45,10 @@ cp -r muse-ai-council/skill/ai_council ~/workspace/custom-skills/
 - 「深度議會看這份合約，找出簽了會後悔的地方。」
 
 模式：`quick`（一輪批判）、`standard`（預設，批判＋修正＋審核）、
-`deep`（2–3 輪＋最終逐條檢查）。
+`deep`（2–3 輪＋最終逐條檢查），另有 `premortem`（事前驗屍）、
+`redteam`（紅隊攻擊已定決策）、`tiebreak`（兩選項僵局強制選邊）。
+也有領域預設：資安審查、定價、招募、架構、研究。報告可存成決策日誌，
+約定日期覆盤哪個聲音說對了。
 
 ## 不用 API key，永遠不用
 

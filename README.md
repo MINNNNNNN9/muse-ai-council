@@ -1,5 +1,9 @@
 # AI Council — a Muse skill
 
+![AI Council](assets/banner.svg)
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) ![No API keys](https://img.shields.io/badge/API%20keys-none-blue.svg) ![Muse skill](https://img.shields.io/badge/Muse-skill-purple.svg)
+
 **Don't trust one AI. Make three argue first.**
 
 AI Council is a skill for [Muse](https://muse.ai) that turns a hard
@@ -40,7 +44,7 @@ Or manually copy `skill/ai_council/` into your Muse custom skills folder:
 
 ```sh
 git clone https://github.com/MINNNNNNN9/muse-ai-council
-cp -r muse-ai-council/skill/ai_council ~/workspace/custom-skills/
+cd muse-ai-council && sh install.sh
 ```
 
 ## Use
@@ -130,6 +134,7 @@ A full sample session is in [examples/example-decision.md](examples/example-deci
   pricing, contracts, personal, pre-mortem
 - [Privacy and safety](docs/privacy-and-safety.md) — what data goes where
 - [Eval scenarios](eval/scenarios.md) — how to test council quality
+- [Presets](docs/presets.md) — security, pricing, hiring, architecture, research lenses
 - [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) ·
   [Contributing](CONTRIBUTING.md)
 
