@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Examples for every preset, plus a Traditional Chinese session.
+- Brief template in the skill folder.
+- Docs: glossary, FAQ, anti-patterns, when-not-to-use, decision journal,
+  security policy. Eval scoring sheet.
+
 ## 0.2.0
 
 - Animated banner, badges, one-command `install.sh`.
