@@ -1,6 +1,6 @@
 # Council Report: <decision>
 
-Preset: <default / security / pricing / hiring / architecture / research>
+Preset: <default / security / pricing / hiring / architecture / research / creative / family>
 Mode: <quick / standard / deep / premortem / redteam / tiebreak>
 Date: <YYYY-MM-DD>
 
@@ -8,6 +8,10 @@ Date: <YYYY-MM-DD>
 
 <one clear recommendation> (Confidence: high/medium/low,
 disagreement: none/low/high)
+
+## Deciding factor
+
+<the one consideration that tipped it>
 
 ## Why
 
