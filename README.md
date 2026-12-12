@@ -56,16 +56,16 @@ Just ask for a council on any decision that matters:
 - "Council mode, quick: Postgres or SQLite for a single-user desktop app?"
 - "Deep council on this contract — find what we'd regret signing."
 
-Modes:
+Modes (see [examples](examples/README.md) for each):
 
 | Mode | Rounds | Best for |
 | --- | --- | --- |
-| `quick` | 1 critique round | Everyday choices, sanity checks |
+| [`quick`](examples/quick-mode.md) | 1 critique round | Everyday choices, sanity checks |
 | `standard` (default) | critique + revision + audit | Decisions with real cost |
 | `deep` | 2–3 rounds + final item-by-item check | Irreversible or expensive decisions |
-| `premortem` | failure stories, worked backward | Plans you're about to approve |
-| `redteam` | all voices attack a made decision | Decisions you want stress-tested |
-| `tiebreak` | two options, forced pick | Deadlocks |
+| [`premortem`](examples/premortem.md) | failure stories, worked backward | Plans you're about to approve |
+| [`redteam`](examples/redteam.md) | all voices attack a made decision | Decisions you want stress-tested |
+| [`tiebreak`](examples/tiebreak.md) | two options, forced pick | Deadlocks |
 
 After the report, the council offers to save it as a **decision journal**
 entry with a review date — so in 90 days you can check which voice was right
