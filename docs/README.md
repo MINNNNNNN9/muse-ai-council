@@ -15,4 +15,4 @@
 - [FAQ](faq.md)
 - [Glossary](glossary.md)
 - [One-page brief](one-page-brief.md) · [Multilingual councils](multilingual.md)
-- [領域預設（繁中）](presets.zh-TW.md) · [術語表（繁中）](glossary.zh-TW.md) · [常見問題（繁中）](faq.zh-TW.md) · [何時不要開議會（繁中）](when-not-to-use.zh-TW.md) · [反模式（繁中）](anti-patterns.zh-TW.md)
+- [領域預設（繁中）](presets.zh-TW.md) · [術語表（繁中）](glossary.zh-TW.md) · [常見問題（繁中）](faq.zh-TW.md) · [何時不要開議會（繁中）](when-not-to-use.zh-TW.md) · [反模式（繁中）](anti-patterns.zh-TW.md) · [隱私與安全（繁中）](privacy-and-safety.zh-TW.md)
