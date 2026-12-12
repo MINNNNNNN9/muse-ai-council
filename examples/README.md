@@ -23,6 +23,7 @@ score, and the minority report doing their jobs.
 
 - [Creative](creative.md) — naming a game, ownability vs descriptiveness
 - [Family](family.md) — moving closer to parents, guilt priced in
+- [Creative（繁中）](creative.zh-TW.md) · [Family（繁中）](family.zh-TW.md)
 
 ## Other languages
 
