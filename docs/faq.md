@@ -29,3 +29,8 @@ in the language they were written.
 Yes, and the minority report matters more there: it gives the losing side
 a written, respected place in the record, which makes the decision easier
 to commit to.
+
+**Can I present the report to my team?**
+Yes — ask for the [slide outline](slide-outline.md) export. The minority
+report is slide 3 on purpose: the losing argument gets heard before the
+room commits, not discovered after.
