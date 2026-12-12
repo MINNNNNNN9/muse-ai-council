@@ -44,9 +44,9 @@ cd muse-ai-council && sh install.sh
 - 「Council mode, quick: Postgres or SQLite？」
 - 「深度議會看這份合約，找出簽了會後悔的地方。」
 
-模式：`quick`（一輪批判）、`standard`（預設，批判＋修正＋審核）、
-`deep`（2–3 輪＋最終逐條檢查），另有 `premortem`（事前驗屍）、
-`redteam`（紅隊攻擊已定決策）、`tiebreak`（兩選項僵局強制選邊）。
+模式：[`quick`](examples/quick-mode.md)（一輪批判）、`standard`（預設，批判＋修正＋審核）、
+`deep`（2–3 輪＋最終逐條檢查），另有 [`premortem`](examples/premortem.md)（事前驗屍）、
+[`redteam`](examples/redteam.md)（紅隊攻擊已定決策）、[`tiebreak`](examples/tiebreak.md)（兩選項僵局強制選邊）。
 也有領域預設：資安審查、定價、招募、架構、研究。報告可存成決策日誌，
 約定日期覆盤哪個聲音說對了。
 
