@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.3.0
 
 - Brief templates: creative and family. Worked examples for both.
 - Slide outline export format for presenting council reports.
