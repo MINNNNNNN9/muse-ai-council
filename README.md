@@ -131,9 +131,11 @@ Full sample sessions for every mode and preset are in [examples/](examples/READM
 
 - [The protocol, in depth](docs/protocol.md) — why each phase exists
 - [Decision brief templates](docs/decision-templates.md) — product, hiring,
-  pricing, contracts, personal, pre-mortem
+  pricing, contracts, personal, creative, family, pre-mortem
 - [Privacy and safety](docs/privacy-and-safety.md) — what data goes where
 - [Eval scenarios](eval/scenarios.md) — how to test council quality
+  ([繁中版](eval/scenarios.zh-TW.md))
+- [Slide outline](docs/slide-outline.md) · [One-page brief](docs/one-page-brief.md) — presenting the report
 - [Presets](docs/presets.md) — security, pricing, hiring, architecture, research, creative, family lenses
 - [When not to convene](docs/when-not-to-use.md) · [Anti-patterns](docs/anti-patterns.md) · [Glossary](docs/glossary.md) · [FAQ](docs/faq.md)
 - [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) ·
