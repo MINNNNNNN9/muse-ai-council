@@ -15,4 +15,4 @@
 - [FAQ](faq.md)
 - [Glossary](glossary.md)
 - [One-page brief](one-page-brief.md) · [Multilingual councils](multilingual.md)
-- [領域預設（繁中）](presets.zh-TW.md) · [術語表（繁中）](glossary.zh-TW.md) · [常見問題（繁中）](faq.zh-TW.md) · [何時不要開議會（繁中）](when-not-to-use.zh-TW.md) · [反模式（繁中）](anti-patterns.zh-TW.md) · [隱私與安全（繁中）](privacy-and-safety.zh-TW.md) · [協議（繁中）](protocol.zh-TW.md) · [決策日誌（繁中）](decision-journal.zh-TW.md) · [簡報大綱（繁中）](slide-outline.zh-TW.md) · [一頁簡報（繁中）](one-page-brief.zh-TW.md)
+- [領域預設（繁中）](presets.zh-TW.md) · [術語表（繁中）](glossary.zh-TW.md) · [常見問題（繁中）](faq.zh-TW.md) · [何時不要開議會（繁中）](when-not-to-use.zh-TW.md) · [反模式（繁中）](anti-patterns.zh-TW.md) · [隱私與安全（繁中）](privacy-and-safety.zh-TW.md) · [協議（繁中）](protocol.zh-TW.md) · [決策日誌（繁中）](decision-journal.zh-TW.md) · [簡報大綱（繁中）](slide-outline.zh-TW.md) · [一頁簡報（繁中）](one-page-brief.zh-TW.md) · [決策模板（繁中）](decision-templates.zh-TW.md)
