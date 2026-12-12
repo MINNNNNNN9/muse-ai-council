@@ -63,3 +63,13 @@ It is one year later and it failed. Known facts today: <...>
 Constraints that were real: <...>
 Early warning signs we could watch: <leave blank for the council>
 ```
+
+## Creative
+
+```markdown
+Decision: <direction, title, style, what ships>
+Audience: <who it is for, where they meet it>
+Constraints: <deadline, budget, brand rules, must-keep elements>
+References I love / hate: <links or names, and why>
+What would make this feel generic: <say it before the council does>
+```
