@@ -2,7 +2,7 @@
 
 Decision: <the exact question, phrased so it can be answered>
 Mode: <quick / standard / deep / premortem / redteam / tiebreak>
-Preset: <default / security / pricing / hiring / architecture / research>
+Preset: <default / security / pricing / hiring / architecture / research / creative / family>
 
 ## Context
 
