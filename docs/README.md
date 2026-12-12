@@ -15,4 +15,4 @@
 - [FAQ](faq.md)
 - [Glossary](glossary.md)
 - [One-page brief](one-page-brief.md) · [Multilingual councils](multilingual.md)
-- [領域預設（繁中）](presets.zh-TW.md)
+- [領域預設（繁中）](presets.zh-TW.md) · [術語表（繁中）](glossary.zh-TW.md)
