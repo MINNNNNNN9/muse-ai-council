@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Brief templates: creative and family. Worked examples for both.
+- Slide outline export format for presenting council reports.
+- Evaluation scenarios in Traditional Chinese.
+- README modes table links to worked examples.
+
 - Examples for every preset, plus a Traditional Chinese session.
 - Brief template in the skill folder.
 - Docs: glossary, FAQ, anti-patterns, when-not-to-use, decision journal,
