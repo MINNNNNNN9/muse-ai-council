@@ -29,3 +29,10 @@ about a class of decisions, that class gets a deeper mode by default.
 One file per decision, named `YYYY-MM-DD-<slug>.md`, in a folder you
 control. Plain markdown, no tooling required. The skill offers to save and
 to remind; it never saves without asking.
+
+## Reviewing with the minority report
+
+At review time, re-read the minority report first. If events proved it
+right, that is not a council failure — it is the journal working. Record
+which voice saw it, and what signal was available at decision time. That
+signal becomes a constraint in the next similar brief.
