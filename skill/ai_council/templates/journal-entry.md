@@ -32,3 +32,4 @@ Review date / trigger: <...>
 - Which condition broke first, or held:
 - Did the minority report age better?
 - Calibration note: <was the confidence honest?>
+- Signal available at decision time that we underweighted:
