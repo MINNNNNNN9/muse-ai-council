@@ -19,6 +19,11 @@ score, and the minority report doing their jobs.
 - [Architecture](architecture.md) — monolith vs microservices
 - [Research](research.md) — betting a quarter on a paper's claim
 
+## By brief
+
+- [Creative](creative.md) — naming a game, ownability vs descriptiveness
+- [Family](family.md) — moving closer to parents, guilt priced in
+
 ## Other languages
 
 - [繁體中文](zh-tw-session.md) — 客服全面改成 AI？
