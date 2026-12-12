@@ -34,3 +34,7 @@ to commit to.
 Yes — ask for the [slide outline](slide-outline.md) export. The minority
 report is slide 3 on purpose: the losing argument gets heard before the
 room commits, not discovered after.
+**Which preset for a personal decision?**
+Family preset, even solo: each-person / long-term / reversibility lenses
+catch what Advocate / Skeptic / Analyst flatten. The brief template is
+[here](decision-templates.md#family).
