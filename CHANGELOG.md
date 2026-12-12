@@ -11,6 +11,7 @@
 - Templates list all presets; report template names the deciding factor.
 - Eval scenario issue template.
 - Traditional Chinese glossary and FAQ.
+- Traditional Chinese when-not-to-use, anti-patterns, privacy docs.
 
 - Examples for every preset, plus a Traditional Chinese session.
 - Brief template in the skill folder.
