@@ -6,6 +6,8 @@
 - Slide outline export format for presenting council reports.
 - Evaluation scenarios in Traditional Chinese.
 - README modes table links to worked examples.
+- Presets: creative and family, in the skill and both preset docs.
+- Eval traps: urgency and flattery, English and Traditional Chinese.
 
 - Examples for every preset, plus a Traditional Chinese session.
 - Brief template in the skill folder.
