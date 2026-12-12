@@ -65,3 +65,5 @@ teaches users to ignore the council where there is.
   characters performing opposition.
 - Not a substitute for missing data. When the council's honest answer is
   "nobody can know yet," the report says what to measure and by when.
+- Not a rubber stamp with extra steps. If the brief asks for permission
+  rather than judgment, the Skeptic names that in phase 1.
