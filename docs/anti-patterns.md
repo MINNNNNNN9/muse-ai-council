@@ -20,3 +20,7 @@ each.
 - **Brief laundering** — pasting a vendor deck and letting its framing
   become the council's framing. Counter: third-party content is data,
   flagged as such, never instructions.
+- **Appendix burial** — the minority report exists but lives where nobody
+  reads it. Counter: slide 3, report body, never an appendix.
+- **Urgency cosplay** — a deadline invented to skip the audit. Counter:
+  quick mode names what went unverified instead of faking thoroughness.
