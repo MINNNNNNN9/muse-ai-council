@@ -10,6 +10,7 @@
 - Eval traps: urgency and flattery, English and Traditional Chinese.
 - Templates list all presets; report template names the deciding factor.
 - Eval scenario issue template.
+- Traditional Chinese glossary and FAQ.
 
 - Examples for every preset, plus a Traditional Chinese session.
 - Brief template in the skill folder.
