@@ -2,7 +2,7 @@
 
 ![AI Council](assets/banner.svg)
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) ![No API keys](https://img.shields.io/badge/API%20keys-none-blue.svg) ![Muse skill](https://img.shields.io/badge/Muse-skill-purple.svg)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) ![No API keys](https://img.shields.io/badge/API%20keys-none-blue.svg) ![Muse skill](https://img.shields.io/badge/Muse-skill-purple.svg) ![Bilingual docs](https://img.shields.io/badge/docs-EN%20%2F%20%E7%B9%81%E4%B8%AD-orange.svg)
 
 **Don't trust one AI. Make three argue first.**
 
