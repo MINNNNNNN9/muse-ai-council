@@ -1,5 +1,7 @@
 # AI Council — Muse skill
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) ![No API keys](https://img.shields.io/badge/API%20keys-none-blue.svg) ![Muse skill](https://img.shields.io/badge/Muse-skill-purple.svg)
+
 **不要只信一個 AI。先讓三個吵一架。**
 
 AI Council 是給 [Muse](https://muse.ai) 的 skill，把困難決策變成結構化的三方討論：
