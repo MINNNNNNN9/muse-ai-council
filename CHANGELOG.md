@@ -8,6 +8,8 @@
 - README modes table links to worked examples.
 - Presets: creative and family, in the skill and both preset docs.
 - Eval traps: urgency and flattery, English and Traditional Chinese.
+- Templates list all presets; report template names the deciding factor.
+- Eval scenario issue template.
 
 - Examples for every preset, plus a Traditional Chinese session.
 - Brief template in the skill folder.
