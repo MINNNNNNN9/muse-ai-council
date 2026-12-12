@@ -154,6 +154,11 @@ default Advocate / Skeptic / Analyst.
   scale), Cost (build + run + migrate-away).
 - **Research** — Hypothesis (strongest claim), Methods (design flaws),
   Replication (what would make the result believable elsewhere).
+- **Creative** — Taste (what is ownable), Audience (who meets it and how),
+  Craft (what shipping it actually takes).
+- **Family** — Each person (what each affected person cares about),
+  Long term (who they are in five years), Reversibility (what can be
+  undone, and at what cost to whom).
 
 State the preset in the report header so the reader knows which lenses were
 used.
