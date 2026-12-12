@@ -66,6 +66,8 @@ skill 可以選擇讓它們入座，達成真正的跨模型討論。它只用�
   [決策簡報模板](docs/decision-templates.md)
 - [隱私與安全](docs/privacy-and-safety.md)、[FAQ](docs/faq.md)、
   [術語表](docs/glossary.md)
+- [評估情境繁中版](eval/scenarios.zh-TW.md)、[領域預設繁中版](docs/presets.zh-TW.md)
+- [簡報大綱匯出](docs/slide-outline.md)、[一頁簡報](docs/one-page-brief.md)
 
 ## 授權
 
