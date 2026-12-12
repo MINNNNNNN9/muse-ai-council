@@ -10,8 +10,9 @@ Thanks for helping the council get smarter.
 - **Decision templates** for domains not covered yet.
 - **Protocol improvements** with a failure story attached: what went wrong,
   which phase should have caught it, what change catches it.
-- **Translations** of the README and eval scenarios. Keep the tagline's
-  punch; keep trap names recognizable across languages.
+- **Translations** into new languages (docs are EN + Traditional Chinese
+  today). Keep the tagline's punch; keep trap names recognizable across
+  languages.
 
 ## Ground rules
 
