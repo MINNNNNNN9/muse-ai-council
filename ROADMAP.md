@@ -5,7 +5,8 @@ trustworthy first, more convenient second.
 
 ## Near
 
-- [x] More eval scenarios (9 traps and counting; contributions welcome)
+- [x] More eval scenarios (9 traps, bilingual; contributions welcome)
+- [x] Docs fully bilingual (English / Traditional Chinese)
 - [ ] Decision journal review flow: outcome vs. report, voice track record
 - [ ] More worked examples per preset (creative and family started)
 - [x] Templates for more domains (product, hiring, pricing, contracts,
