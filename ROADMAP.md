@@ -8,14 +8,14 @@ trustworthy first, more convenient second.
 - [x] More eval scenarios (9 traps and counting; contributions welcome)
 - [ ] Decision journal review flow: outcome vs. report, voice track record
 - [x] Templates for more domains (product, hiring, pricing, contracts,
-      personal, pre-mortem)
-- [ ] Creative and family decision templates
+      personal, creative, family, pre-mortem)
+- [x] Creative and family decision templates
 
 ## Later
 
 - [x] Council presets: security, pricing, hiring, architecture, research
 - [x] One-page brief export
-- [ ] Slide outline export
+- [x] Slide outline export
 - [x] Multi-language briefs documented; translation checked in audit phase
 
 ## Explicitly not planned
