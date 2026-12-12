@@ -28,3 +28,5 @@ Rules:
 - Numbers in the brief must match the report exactly. Compression is not
   rounding in your favor.
 - Link or attach the full report wherever the brief travels.
+- Presenting instead of circulating? Use the
+  [slide outline](slide-outline.md) — same rules, bigger font.
