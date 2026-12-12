@@ -25,6 +25,6 @@ constraints in yours. Voices quote evidence in the original and reason in
 the report language. Untranslated jargon gets a one-line gloss the first
 time it appears.
 
-Currently documented examples: English and Traditional Chinese, including
-the [eval scenarios](../eval/scenarios.zh-TW.md). README and eval
-translations are welcome contributions.
+Documentation is fully bilingual: English and Traditional Chinese,
+including eval scenarios, templates, presets, and worked examples.
+Translations into other languages are welcome contributions.
