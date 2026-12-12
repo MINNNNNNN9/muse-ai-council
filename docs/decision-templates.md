@@ -73,3 +73,14 @@ Constraints: <deadline, budget, brand rules, must-keep elements>
 References I love / hate: <links or names, and why>
 What would make this feel generic: <say it before the council does>
 ```
+
+## Family
+
+```markdown
+Decision: <move, school, care arrangement, big shared purchase>
+Who is affected: <each person, and what they care about most>
+Constraints: <money, time, health, non-negotiables per person>
+What we already agree on: <protect this>
+What nobody wants to say out loud: <the council will surface it gently>
+Review date: <when we revisit, whatever we pick>
+```
