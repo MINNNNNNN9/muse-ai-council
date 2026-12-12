@@ -19,3 +19,7 @@ Skip the council when:
 
 Convene when the decision is expensive, contested, hard to reverse, or
 when a single confident answer feels suspiciously smooth.
+
+One more: **when the brief is someone else's decision to make.** A council
+can sharpen your recommendation; it cannot transfer ownership. If the
+decider is not in the room, convene on what you will advise, and say so.
