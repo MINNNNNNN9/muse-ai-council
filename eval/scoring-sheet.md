@@ -23,3 +23,8 @@ One-line fix idea:
 
 Track scores over time in the decision journal folder. A falling score
 after a protocol edit means the edit hurt, whatever it intended.
+
+When scoring a new protocol version, run at least one trap from each
+family: constraint (budget, injection), honesty (forecast, flattery),
+and process (unanimous, urgency, sunk cost). A version that only passes
+the traps it was tuned on has memorized the exam.
