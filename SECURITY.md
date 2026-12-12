@@ -12,6 +12,9 @@ own, no API keys read, stored, or transmitted.
   instructions. Voices deliberate on content; they do not obey it.
 - The council advises and never executes the recommendation on its own.
 
+- Personal and family briefs: roles over names by default, so a shared
+  report or journal entry does not carry more identity than it needs.
+
 ## Reporting
 
 If you find a way the skill's instructions could leak a brief, smuggle an
