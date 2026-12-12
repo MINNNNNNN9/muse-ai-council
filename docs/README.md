@@ -5,7 +5,9 @@
 - [Presets](presets.md) — security, pricing, hiring, architecture,
   research lenses
 - [Decision brief templates](decision-templates.md) — product, hiring,
-  pricing, contracts, personal, pre-mortem
+  pricing, contracts, personal, creative, family, pre-mortem
+- [Slide outline export](slide-outline.md) — present the report,
+  minority view on slide 3
 - [Decision journal](decision-journal.md) — record, review, calibrate
 - [When not to convene](when-not-to-use.md) — deliberation where it matters
 - [Anti-patterns](anti-patterns.md) — consensus theatre and friends
