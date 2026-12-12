@@ -21,3 +21,7 @@
   architecture, research). Same protocol, sharper lenses.
 - **Early exit** — stopping after critique when blind proposals converged
   and no material flaw surfaced. Deliberation where it matters.
+- **Deciding factor** — the one consideration that actually tipped the
+  recommendation. If it changes, the recommendation should too.
+- **Kill criteria** — pre-agreed numbers or events that mean revert,
+  decided before sunk cost starts arguing.
