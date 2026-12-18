@@ -28,3 +28,4 @@ score, and the minority report doing their jobs.
 ## Other languages
 
 - [繁體中文](zh-tw-session.md) — 客服全面改成 AI？
+- [Retrospective example](retrospective-example.md)
