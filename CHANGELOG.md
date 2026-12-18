@@ -14,7 +14,6 @@
 - Traditional Chinese when-not-to-use, anti-patterns, privacy docs.
 - Traditional Chinese protocol, journal, slide outline, one-page brief.
   Docs are now fully bilingual.
-
 - Examples for every preset, plus a Traditional Chinese session.
 - Brief template in the skill folder.
 - Docs: glossary, FAQ, anti-patterns, when-not-to-use, decision journal,
