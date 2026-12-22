@@ -19,6 +19,7 @@ score, and the minority report doing their jobs.
 - [Architecture](architecture.md) — monolith vs microservices
 - [Research](research.md) — betting a quarter on a paper's claim
 - [Vendor selection](vendor-selection.md) — cheap self-hosted vs managed, attention priced in
+- [供應商選擇（繁中）](vendor-selection.zh-TW.md)
 
 ## By brief
 
