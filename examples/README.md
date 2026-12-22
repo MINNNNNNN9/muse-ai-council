@@ -18,6 +18,7 @@ score, and the minority report doing their jobs.
 - [Hiring](hiring.md) — senior generalist vs two juniors
 - [Architecture](architecture.md) — monolith vs microservices
 - [Research](research.md) — betting a quarter on a paper's claim
+- [Vendor selection](vendor-selection.md) — cheap self-hosted vs managed, attention priced in
 
 ## By brief
 
