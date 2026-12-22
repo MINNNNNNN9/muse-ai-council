@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Troubleshooting guide, English and Traditional Chinese.
+- Vendor selection worked example.
+
 ## 0.3.0
 
 - Brief templates: creative and family. Worked examples for both.
