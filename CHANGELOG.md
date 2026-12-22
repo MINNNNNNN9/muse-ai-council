@@ -3,7 +3,8 @@
 ## Unreleased
 
 - Troubleshooting guide, English and Traditional Chinese.
-- Vendor selection worked example.
+- Vendor selection worked example, English and Traditional Chinese.
+- Brief checklist, English and Traditional Chinese.
 
 ## 0.3.0
 
